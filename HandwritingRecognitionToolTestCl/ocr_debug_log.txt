@@ -1,0 +1,433 @@
+=== OCR Result ===
+5
+
+Words: 1  Chars: 2  Time: 77.0863ms
+
+=== OCR Result ===
+e
+
+Words: 1  Chars: 2  Time: 89.4639ms
+
+=== OCR Result ===
+@
+—
+
+Words: 2  Chars: 6  Time: 96.331ms
+
+=== OCR Result ===
+e
+Lt
+
+Words: 2  Chars: 5  Time: 109.183ms
+
+=== OCR Result ===
+—
+IR
+
+Words: 2  Chars: 7  Time: 104.547ms
+
+=== OCR Result ===
+o E——
+A
+
+Words: 3  Chars: 12  Time: 87.5293ms
+
+=== OCR Result ===
+A
+
+Words: 1  Chars: 2  Time: 70.6918ms
+
+=== OCR Result ===
+— e
+AL
+
+Words: 3  Chars: 9  Time: 114.67ms
+
+=== OCR Result ===
+‘
+K
+
+Words: 2  Chars: 6  Time: 72.8713ms
+
+=== OCR Result ===
+ww"-'. e ey - apiv o+ bRy L S Y .. 1 Pre @
+————————————
+(
+——— — —
+
+Words: 19  Chars: 100  Time: 206.062ms
+
+=== OCR Result ===
+ww"-'. e ey - apiv o+ bRy L S Y .. 1 Pre @
+|
+M»
+
+Words: 16  Chars: 49  Time: 203.089ms
+
+=== OCR Result ===
+ww"-'. e ey - apiv o+ bRy L S Y .. 1 Pre @
+|
+!
+8
+|
+
+Words: 18  Chars: 51  Time: 183.422ms
+
+=== OCR Result ===
+ww"-'. e ey - apiv o+ bRy L S Y .. 1 Pre @
+|
+| )
+. /
+/ \
+’
+8
+|
+
+Words: 24  Chars: 65  Time: 186.22ms
+
+=== OCR Result ===
+|
+
+Words: 1  Chars: 2  Time: 10.9126ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 19.1197ms
+
+=== OCR Result ===
+R
+4= LO
+
+Words: 3  Chars: 8  Time: 80.5975ms
+
+=== OCR Result ===
+R
+4= LO
+
+Words: 3  Chars: 8  Time: 79.3868ms
+
+=== OCR Result ===
+R
+f (
+HELLO
+o O D ¢ N TN
+
+Words: 10  Chars: 26  Time: 115.274ms
+
+=== OCR Result ===
+il
+
+Words: 1  Chars: 3  Time: 8.044ms
+
+=== OCR Result ===
+RO HAN
+
+Words: 2  Chars: 7  Time: 39.3821ms
+
+=== OCR Result ===
+-
+
+Words: 1  Chars: 2  Time: 37.3948ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 15.5539ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 15.4774ms
+
+=== OCR Result ===
+U
+
+Words: 1  Chars: 2  Time: 7.7893ms
+
+=== OCR Result ===
+R
+
+Words: 1  Chars: 2  Time: 35.2194ms
+
+=== OCR Result ===
+R
+
+Words: 1  Chars: 2  Time: 34.6887ms
+
+=== OCR Result ===
+R
+
+Words: 1  Chars: 2  Time: 35.4395ms
+
+=== OCR Result ===
+e[S
+
+Words: 1  Chars: 4  Time: 24.295ms
+
+=== OCR Result ===
+HELL O
+
+Words: 2  Chars: 7  Time: 31.6131ms
+
+=== OCR Result ===
+H O
+UL
+
+Words: 3  Chars: 7  Time: 36.2151ms
+
+=== OCR Result ===
+NICE
+
+Words: 1  Chars: 5  Time: 14.6861ms
+
+=== OCR Result ===
+2O AN
+
+Words: 2  Chars: 6  Time: 21.8403ms
+
+=== OCR Result ===
+N R
+<) \i\[\/
+
+Words: 4  Chars: 14  Time: 49.0284ms
+
+=== OCR Result ===
+L
+<) \i\aN
+
+Words: 3  Chars: 11  Time: 44.3221ms
+
+=== OCR Result ===
+L
+<) \i\aN
+
+Words: 3  Chars: 11  Time: 43.8158ms
+
+=== OCR Result ===
+L
+<) \i\aN
+
+Words: 3  Chars: 11  Time: 43.2661ms
+
+=== OCR Result ===
+L
+<) \i\aN
+
+Words: 3  Chars: 11  Time: 44.1259ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 16.6927ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 23.6282ms
+
+=== OCR Result ===
+ARV LD
+
+Words: 2  Chars: 7  Time: 44.3632ms
+
+=== OCR Result ===
+HEL LU
+
+Words: 2  Chars: 7  Time: 35.0978ms
+
+=== OCR Result ===
+HEL LU
+
+Words: 2  Chars: 7  Time: 36.3354ms
+
+=== OCR Result ===
+HEL LU
+
+Words: 2  Chars: 7  Time: 34.451ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 32.7829ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 40.4275ms
+
+=== OCR Result ===
+p—
+deLLd
+7 &S
+
+Words: 4  Chars: 16  Time: 90.697ms
+
+=== OCR Result ===
+p—
+deLLd
+7 &S
+
+Words: 4  Chars: 16  Time: 90.8883ms
+
+=== OCR Result ===
+p—
+deLLd
+7 &S
+
+Words: 4  Chars: 16  Time: 90.474ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 45.9234ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 49.0044ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 49.2715ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 49.1413ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 51.256ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 51.0258ms
+
+=== OCR Result ===
+HELLO
+
+Words: 1  Chars: 6  Time: 50.5921ms
+
+=== OCR Result ===
+N
+
+Words: 1  Chars: 2  Time: 2.7234ms
+
+=== OCR Result ===
+Z00)
+
+Words: 1  Chars: 5  Time: 53.9879ms
+
+=== OCR Result ===
+TRE &
+
+Words: 2  Chars: 6  Time: 33.688ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 13.2766ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 13.5228ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 13.2731ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 13.1832ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 18.0988ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 23.5957ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 23.8611ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 23.6272ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 24.3172ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 13.842ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 35.3513ms
+
+=== OCR Result ===
+TREE
+
+Words: 1  Chars: 5  Time: 22.084ms
+
+=== OCR Result ===
+517570
+
+Words: 1  Chars: 7  Time: 24.9043ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 11.1175ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 25.8897ms
+
+=== OCR Result ===
+017970
+
+Words: 1  Chars: 7  Time: 49.5981ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 3.6045ms
+
+=== OCR Result ===
+N
+
+Words: 1  Chars: 2  Time: 22.4015ms
+
+=== OCR Result ===
+N
+
+Words: 1  Chars: 2  Time: 22.3054ms
+
+=== OCR Result ===
+S S G W
+
+Words: 4  Chars: 8  Time: 20.8389ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 4.006ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 3.9727ms
+
+=== OCR Result ===
+
+Words: 0  Chars: 0  Time: 12.1405ms
+
+=== OCR Result ===
+GOD
+
+Words: 1  Chars: 4  Time: 40.613ms
+
+=== OCR Result ===
+GrOD
+
+Words: 1  Chars: 5  Time: 36.2856ms
+
