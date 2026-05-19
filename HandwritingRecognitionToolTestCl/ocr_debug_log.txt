@@ -431,3 +431,23 @@ GrOD
 
 Words: 1  Chars: 5  Time: 36.2856ms
 
+=== OCR Result ===
+RN
+
+Words: 1  Chars: 3  Time: 39.3793ms
+
+=== OCR Result ===
+TREE
+
+Words: 1  Chars: 5  Time: 23.1429ms
+
+=== OCR Result ===
+Z UB
+
+Words: 2  Chars: 5  Time: 22.6687ms
+
+=== OCR Result ===
+SAIEED
+
+Words: 1  Chars: 7  Time: 58.8054ms
+

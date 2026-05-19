@@ -1,0 +1,7 @@
+TREE
+
+
+--- Stats ---
+Words: 1
+Chars: 5
+Time (ms): 23

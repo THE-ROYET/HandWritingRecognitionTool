@@ -700,3 +700,36 @@ Words: 1  Chars: 5  Time: 36ms
 Word confidences:
   [0%] GrOD
 
+=== Test Case ===
+Input image: framebuffer_capture
+OCR Output:  RN
+
+Words: 1  Chars: 3  Time: 39ms
+Word confidences:
+  [45%] RN
+
+=== Test Case ===
+Input image: framebuffer_capture
+OCR Output:  TREE
+
+Words: 1  Chars: 5  Time: 23ms
+Word confidences:
+  [74%] TREE
+
+=== Test Case ===
+Input image: framebuffer_capture
+OCR Output:  Z UB
+
+Words: 2  Chars: 5  Time: 22ms
+Word confidences:
+  [72%] Z
+  [0%] UB
+
+=== Test Case ===
+Input image: framebuffer_capture
+OCR Output:  SAIEED
+
+Words: 1  Chars: 7  Time: 58ms
+Word confidences:
+  [85%] SAIEED
+
